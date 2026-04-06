@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF7FB">
+
+    <TextView
+        android:id="@+id/essMainBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Smart Converter"
+        android:textStyle="bold"
+        android:textSize="26sp"
+        android:textColor="#2D6A4F"
+        android:gravity="center"
+        android:paddingTop="18dp"
+        android:paddingBottom="14dp" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/essTabSwitcher"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FDE2E4"
+        app:tabIndicatorColor="#40916C"
+        app:tabIndicatorFullWidth="false"
+        app:tabMode="fixed"
+        app:tabSelectedTextColor="#2D6A4F"
+        app:tabTextColor="#9D8189" />
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/essSlideBoard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
